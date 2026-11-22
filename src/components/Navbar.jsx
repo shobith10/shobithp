@@ -21,7 +21,7 @@ export default function Navbar() {
                 </div>
 
                 <a
-                    href="https://drive.google.com/file/d/1b4eZaC2sDuVO4eV29tC5PlfqxT-njUlM/view?usp=sharing"
+                    href="https://drive.google.com/file/d/1FQifCic0dzjxlEd16wOZ802pEUmmIyO1/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="resume-link"
