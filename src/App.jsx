@@ -6,12 +6,14 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Achievements from './components/Achievements';
 import Contact from './components/Contact';
+import { portfolioData } from './data/portfolio';
 
 function App() {
     return (
         <div className="min-h-screen text-[#f3f4f6]">
             <Navbar />
-            <main className="mx-auto max-w-4xl px-4 pt-24 sm:px-6 lg:px-8">
+            <a className="skip-link" href="#main-content">Skip to content</a>
+            <main id="main-content" className="mx-auto max-w-6xl px-5 pt-32 sm:px-8">
                 <Hero />
                 <About />
                 <Experience />
@@ -20,8 +22,9 @@ function App() {
                 <Achievements />
                 <Contact />
 
-                <footer className="border-t border-[#1f2d22] py-8 text-sm text-[#6b7280]">
-                    <p>© 2024 Shobith P. All rights reserved.</p>
+                <footer className="site-footer">
+                    <p>© {new Date().getFullYear()} Shobith P</p>
+                    <a href={portfolioData.website}>portfolio.shobith.online</a>
                 </footer>
             </main>
         </div>

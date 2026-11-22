@@ -1,31 +1,63 @@
+import { useState } from 'react';
 import { portfolioData } from '../data/portfolio';
+import ProjectDetails from './ProjectDetails';
+
+const categories = ['All', ...new Set(portfolioData.projects.map((project) => project.category))];
 
 export default function Projects() {
+    const [activeCategory, setActiveCategory] = useState('All');
+    const [selectedProject, setSelectedProject] = useState(null);
+    const visibleProjects = activeCategory === 'All'
+        ? portfolioData.projects
+        : portfolioData.projects.filter((project) => project.category === activeCategory);
+
     return (
         <section id="projects" className="section-shell">
-            <p className="text-sm uppercase tracking-[0.3em] accent">/ projects</p>
-            <h2 className="section-heading">selected work</h2>
+            <p className="eyebrow">Selected work</p>
+            <h2 className="section-heading">Products with real-world impact</h2>
+            <p className="section-copy section-intro">
+                Cross-platform healthcare, enterprise, and commerce systems designed for real users and demanding workflows.
+            </p>
 
-            <div className="space-y-6">
-                {portfolioData.projects.map((project, index) => (
-                    <div key={index} className="border-b border-[#1f2d22] pb-6 last:border-none">
-                        <div className="mb-2 flex flex-wrap items-center gap-3">
-                            <h3 className="text-lg text-[#f3f4f6]">{project.title}</h3>
-                            <span className="text-sm accent">{project.icon}</span>
-                        </div>
-                        <p className="mb-3 section-copy">{project.description}</p>
-                        <div className="flex flex-wrap gap-2 text-sm text-[#9ca3af]">
-                            {project.technologies.map((tech, i) => (
-                                <span key={i}>[{tech}]</span>
-                            ))}
-                        </div>
-                        <div className="mt-3 flex flex-wrap gap-4 text-sm">
-                            <a href={project.links.demo} className="soft-link">[ demo ]</a>
-                            <a href={project.links.github} className="soft-link">[ code ]</a>
-                        </div>
-                    </div>
+            <div className="filter-list" role="group" aria-label="Filter projects by category">
+                {categories.map((category) => (
+                    <button
+                        key={category}
+                        type="button"
+                        className={`filter-button${activeCategory === category ? ' is-active' : ''}`}
+                        aria-pressed={activeCategory === category}
+                        onClick={() => setActiveCategory(category)}
+                    >
+                        {category}
+                    </button>
                 ))}
             </div>
+
+            <div className="project-grid">
+                {visibleProjects.map((project) => (
+                    <article className="project-card" key={project.title}>
+                        <div className="project-card-topline">
+                            <span className="project-mark" aria-hidden="true">{project.icon}</span>
+                            <span className="project-category">{project.category}</span>
+                        </div>
+                        <h3>{project.title}</h3>
+                        <p className="section-copy">{project.description}</p>
+                        <ul className="impact-list" aria-label="Project impact">
+                            {project.impact.map((impact) => <li key={impact}>{impact}</li>)}
+                        </ul>
+                        <div className="tag-list" aria-label="Architecture">
+                            {project.architecture.map((tag) => <span className="tag" key={tag}>{tag}</span>)}
+                        </div>
+                        <button className="text-button" type="button" onClick={() => setSelectedProject(project)}>
+                            Explore case study <span aria-hidden="true">→</span>
+                        </button>
+                    </article>
+                ))}
+            </div>
+
+            {selectedProject && (
+                <ProjectDetails project={selectedProject} onClose={() => setSelectedProject(null)} />
+            )}
         </section>
     );
 }

@@ -16,8 +16,9 @@ export default function SocialLinks({ links, compact = false }) {
                     <a
                         key={link.platform}
                         href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        target={link.url.startsWith('http') ? '_blank' : undefined}
+                        rel={link.url.startsWith('http') ? 'noopener noreferrer' : undefined}
+                        aria-label={link.platform}
                         className="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 text-primary-600 rounded-lg hover:bg-primary-100 transition-colors font-medium text-sm"
                     >
                         {getIcon(link.icon)}
@@ -33,10 +34,11 @@ export default function SocialLinks({ links, compact = false }) {
                 <a
                     key={link.platform}
                     href={link.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    target={link.url.startsWith('http') ? '_blank' : undefined}
+                    rel={link.url.startsWith('http') ? 'noopener noreferrer' : undefined}
                     className="text-primary-500 hover:text-primary-600 transition-colors"
                     title={link.platform}
+                    aria-label={link.platform}
                 >
                     <span className="text-2xl">{getIcon(link.icon)}</span>
                 </a>

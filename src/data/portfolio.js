@@ -1,173 +1,174 @@
 export const portfolioData = {
     name: "Shobith P",
-    title: "Senior Flutter Developer | Project Delivery Lead",
-    subtitle: "Flutter • Cross-Platform Delivery • Design-to-Implementation Leadership",
+    title: "Senior Flutter Developer | Mobile Architect",
+    headline: "Flutter, Dart, Android/Kotlin, iOS/Swift",
+    subtitle: "Building secure, scalable mobile products with nearly 5 years of experience.",
     email: "shobithknb99@gmail.com",
     phone: "+91 9526772932",
     location: "Thrissur, Kerala, India",
-    bio: "Senior Flutter Developer with nearly 5 years of experience leading full-cycle mobile product delivery across Healthcare, ERP, and E-commerce domains. I combine deep technical execution with project planning, workflow design, architecture ownership, and implementation leadership to deliver scalable digital products from concept to release.",
+    website: "https://portfolio.shobith.online",
+    bio: "Senior Flutter Developer and Mobile Architect with nearly 5 years of experience designing, building, and shipping secure cross-platform products across healthcare, enterprise, and e-commerce. I specialize in modular Clean Architecture, measurable performance improvements, and Flutter-to-native integrations across Android and iOS.",
 
     about: [
-        "I bring nearly 5 years of hands-on experience in Flutter development, cross-platform product delivery, and technical leadership across healthcare, ERP, and e-commerce solutions. My work spans architecture design, UI/UX implementation, REST and real-time API integration, testing, release management, and stakeholder communication.",
-        "At Grapes Innovative Solutions, I have been driving product workflows, team execution, and implementation planning for applications used in hospital management, telemedicine, and enterprise operations. I enjoy translating business requirements into structured project flows, prioritizing features, and guiding the team from design discussions to final deployment.",
-        "Beyond development, I focus on requirement analysis, workflow architecture, team coordination, and delivery strategy. My experience positions me as a senior engineer who can not only build applications but also define project direction, lead execution, and ensure design decisions translate cleanly into successful implementation."
+        "I bring nearly 5 years of hands-on experience architecting, developing, testing, and releasing Flutter applications for healthcare, enterprise, and commerce. I focus on maintainable architecture, dependable offline and real-time experiences, and secure handling of sensitive data.",
+        "At Grapes Innovative Solutions, I build and guide cross-platform products used in clinical and enterprise workflows. My work spans modular architecture, native platform channels, performance profiling, developer mentorship, release automation, and AI-assisted engineering with security and test validation.",
+        "I enjoy turning complex product requirements into reliable mobile systems—and helping teams ship them with confidence."
     ],
 
     experience: [
         {
-            title: "Flutter Developer / Team Lead",
+            title: "Senior Flutter Developer",
             company: "Grapes Innovative Solutions",
-            period: "April 2023 - Present",
+            location: "Infopark, Thrissur",
+            period: "Apr 2023 – Present",
             responsibilities: [
-                "Led a team of 5 Flutter developers in planning, execution, and delivery of cross-platform applications for healthcare and enterprise workflows.",
-                "Defined project architecture, feature breakdown, implementation strategy, and delivery timelines to ensure smooth execution across Android, iOS, Web, and TV platforms.",
-                "Built and maintained major healthcare applications including DoctorG, MyGrapes, and Ghealth with Clean Architecture, API integration, Firebase services, and real-time telemedicine features.",
-                "Managed application release processes, Play Store and App Store submissions, bug triage, deployment workflows, and production stabilization for 10+ apps.",
-                "Collaborated closely with stakeholders to convert business requirements into structured workflows, technical design, and implementation roadmaps."
+                "Introduced modular Clean Architecture with Riverpod/BLoC, increasing cross-project code reusability by 40% and reducing bundle size by 10%.",
+                "Mentored developers and interns; established PR reviews and linting standards that reduced production defects by 30%.",
+                "Used Flutter DevTools and Crashlytics to profile performance and reliability, contributing to a 25% increase in user engagement.",
+                "Built Kotlin/Swift Platform Channel integrations for biometrics and encrypted local storage, supporting clinical data security.",
+                "Owned CI/CD and staged rollouts for 10+ Play Store and App Store applications.",
+                "Adopted Cursor, Claude Code, and GitHub Copilot for enterprise AI workflows with security review and test validation."
             ]
         },
         {
-            title: "Flutter Developer",
+            title: "Flutter & Mobile Application Developer",
             company: "Techgebra Software LLP",
-            period: "December 2021 - March 2023",
+            location: "Govt. Cyberpark, Calicut",
+            period: "Dec 2021 – Mar 2023",
             responsibilities: [
-                "Implemented CI workflows and testing practices to improve application reliability, performance, and deployment consistency across platforms.",
-                "Developed high-speed POS and ERP/CRM workflows with Bluetooth printing, offline storage, delivery tracking, push notifications, and deep linking support.",
-                "Worked on e-commerce and enterprise application modules with a focus on business process flow, user experience, API integration, and release readiness.",
-                "Participated in requirement interpretation, technical design, feature prioritization, and project execution planning in close coordination with the product team."
+                "Delivered full-lifecycle applications for e-commerce, POS billing, and enterprise workflows.",
+                "Implemented offline-first synchronization and Bluetooth thermal-printer integrations.",
+                "Built responsive real-time features with WebSockets and resilient REST interceptors.",
+                "Contributed unit/widget tests, Agile delivery, and reliable release practices."
             ]
         }
     ],
 
     projects: [
         {
-            title: "Oncology App",
-            description: "Hospital management module designed to support oncology workflows with responsive multi-user operations and AI-enhanced decision support for tumor board processes.",
-            technologies: ["Provider", "Clean Architecture", "Android", "iOS", "AI API Integration"],
-            icon: "🩺",
-            links: {
-                demo: "#",
-                github: "#"
-            }
+            title: "DoctorG & Ghealth",
+            category: "Healthcare",
+            description: "Telemedicine and hospital EMR for Android and iOS, connecting patients with clinical teams and streamlining care.",
+            impact: ["70% faster clinical decision-making", "60% broader remote consultation access for bedridden patients"],
+            architecture: ["Flutter", "Clean Architecture", "MethodChannels", "Riverpod/BLoC"],
+            technologies: ["WebSockets", "Encrypted EMR", "Razorpay", "Crashlytics"],
+            security: "Encrypted EMR records and secure native integrations for sensitive clinical workflows.",
+            performance: "Real-time clinical updates and performance monitoring with Crashlytics.",
+            icon: "DG"
         },
         {
-            title: "G Dental App",
-            description: "Comprehensive clinic and dental college system supporting dual workflow models, clinical hierarchy management, approvals, and operational visibility.",
-            technologies: ["Riverpod", "Clean Architecture", "Android", "iOS"],
-            icon: "🦷",
-            links: {
-                demo: "#",
-                github: "#"
-            }
-        },
-        {
-            title: "Doctor-G & G Health",
-            description: "Telemedicine and patient communication platform with centralized EMR, video consultation, payments, and streamlined hospital communication pipelines.",
-            technologies: ["Provider", "GetX", "Clean Architecture", "MVC", "Razorpay"],
-            icon: "📲",
-            links: {
-                demo: "#",
-                github: "#"
-            }
+            title: "Oncology & Dental Clinical Suites",
+            category: "Healthcare",
+            description: "Multi-role clinical management applications for oncology and dental teams across Android and iOS.",
+            impact: ["Connected multi-user clinical workflows", "Offline access with reliable synchronization"],
+            architecture: ["Flutter", "Clean Architecture", "Feature modularization"],
+            technologies: ["Offline-first persistence", "Multi-user sync", "Role-based workflows"],
+            security: "Strict data-sensitivity controls and role-aware access for clinical information.",
+            performance: "Local-first workflows keep essential tasks responsive when connectivity is limited.",
+            icon: "CL"
         },
         {
             title: "GOffice",
-            description: "Digital file approval workflow replacing physical paperwork with secure document-based collaboration, confidentiality controls, and faster operational approvals.",
-            technologies: ["GetX", "MVC", "Android", "iOS", "Web"],
-            icon: "📁",
-            links: {
-                demo: "#",
-                github: "#"
-            }
+            category: "Enterprise",
+            description: "Enterprise digital approval and workflow platform for Android, iOS, and Flutter Web, replacing manual paper approvals.",
+            impact: ["Unified cross-platform codebase", "Digitized document routing and approval workflows"],
+            architecture: ["Flutter", "Flutter Web", "Role-based architecture"],
+            technologies: ["Encrypted document routing", "Multi-platform workflows"],
+            security: "Encrypted document routing with role-based access controls.",
+            performance: "A unified Flutter codebase supports consistent workflows across mobile and web.",
+            icon: "GO"
         },
         {
             title: "Mazra Fresh",
-            description: "E-commerce ordering platform focused on order fulfillment performance, responsive UI, and improved user experience across mobile workflows.",
-            technologies: ["GetX", "MVC", "Android", "iOS"],
-            icon: "🛒",
-            links: {
-                demo: "#",
-                github: "#"
-            }
+            category: "E-commerce",
+            description: "High-volume e-commerce and delivery applications for Android and iOS with live order tracking.",
+            impact: ["40% faster order fulfillment"],
+            architecture: ["Flutter", "Optimized state management", "Real-time updates"],
+            technologies: ["Live order tracking", "E-commerce", "Delivery workflows"],
+            security: "Secure API-driven order and customer workflows.",
+            performance: "Optimized state management and live tracking improved fulfillment speed by 40%.",
+            icon: "MF"
         }
     ],
 
     skills: {
-        mobile: [
-            { name: "Flutter", proficiency: 95 },
-            { name: "Dart", proficiency: 95 },
-            { name: "Cross-Platform Architecture", proficiency: 92 },
-            { name: "Responsive UI Design", proficiency: 90 },
-            { name: "State Management", proficiency: 90 }
-        ],
-        backend: [
-            { name: "REST APIs", proficiency: 90 },
-            { name: "WebSockets", proficiency: 82 },
-            { name: "Firebase", proficiency: 90 },
-            { name: "AI/LLM Integration", proficiency: 80 },
-            { name: "JSON & Data Modeling", proficiency: 88 }
-        ],
-        tools: [
-            { name: "Git & GitHub", proficiency: 92 },
-            { name: "CI/CD Automation", proficiency: 85 },
-            { name: "Postman", proficiency: 88 },
-            { name: "Jira", proficiency: 85 },
-            { name: "Play Store & App Store", proficiency: 88 }
-        ],
-        soft: [
-            "Project Planning",
-            "Requirements Analysis",
-            "Technical Leadership",
-            "Agile Delivery",
-            "Client Communication",
-            "Scope Management",
-            "System Design",
-            "Workflow Design",
-            "Design & Implementation",
-            "Stakeholder Management",
-            "Roadmap Planning",
-            "Mentoring",
-            "Problem Solving",
-            "Product Thinking"
+        groups: [
+            {
+                title: "Flutter & Dart Ecosystem",
+                skills: ["Flutter 3.x", "Dart", "Isolates", "Impeller/Skia profiling", "Flutter Web", "Android TV", "Custom animations"]
+            },
+            {
+                title: "Architecture & State Management",
+                skills: ["Clean Architecture", "Feature modularization", "MVVM", "MVC", "BLoC", "Riverpod", "Provider", "GetX", "get_it/injectable"]
+            },
+            {
+                title: "Native Interop & Platform Depth",
+                skills: ["MethodChannel/EventChannel", "Kotlin", "Jetpack Compose", "Swift", "SwiftUI", "FCM/APNs", "Deep Linking", "Bluetooth/Hardware SDKs"]
+            },
+            {
+                title: "Data, Networking & Security",
+                skills: ["REST/Dio/Retrofit", "WebSockets", "SQLite/Hive/Isar/DataStore", "KeyStore/Keychain", "Certificate Pinning", "Biometric Auth", "Razorpay"]
+            },
+            {
+                title: "Testing, DevOps & Observability",
+                skills: ["flutter_test/Mockito", "GitHub Actions/Codemagic/Fastlane", "Firebase Auth/Firestore/Crashlytics/Performance", "Play Console & App Store Connect"]
+            },
+            {
+                title: "AI-Assisted Engineering",
+                skills: ["Cursor", "Claude Code", "GitHub Copilot", "AI-assisted test generation", "Refactoring & validation"]
+            }
         ]
     },
 
     achievements: [
         {
-            title: "Team Leadership",
-            description: "Led a cross-functional Flutter team of 5 developers and drove execution across enterprise-grade mobile applications.",
-            icon: "👥"
+            title: "Architecture & Reuse",
+            description: "Modular Clean Architecture increased cross-project code reusability by 40%.",
+            icon: "AR"
         },
         {
-            title: "Project Delivery",
-            description: "Managed app lifecycle from requirement planning and design to implementation, QA, release, and deployment for 10+ products.",
-            icon: "🚀"
+            title: "Reliable Releases",
+            description: "CI/CD and staged rollouts across more than 10 Play Store and App Store applications.",
+            icon: "RR"
         },
         {
-            title: "Business Impact",
-            description: "Improved user engagement, enhanced operational efficiency, and supported digital transformation across healthcare and enterprise workflows.",
-            icon: "📈"
+            title: "Mentorship & Quality",
+            description: "Developer mentorship and PR/linting standards reduced production defects by 30%.",
+            icon: "MQ"
         },
         {
-            title: "Architecture & Optimization",
-            description: "Built scalable solutions using Clean Architecture, reduced bundle size, and improved app performance and maintainability.",
-            icon: "⚙️"
+            title: "Community Lead",
+            description: "Lead the Syncircle Tech Community through meetups, webinars, and mentorship on Flutter architecture, mobile engineering, and AI workflows.",
+            icon: "SC"
+        }
+    ],
+
+    community: [
+        {
+            title: "Community Lead",
+            organization: "Syncircle Tech Community",
+            details: "Meetups, technical webinars, and mentorship on Flutter architecture, mobile engineering, and AI workflows."
+        },
+        {
+            title: "Continuous Learning",
+            organization: "Advanced Flutter: Build Enterprise-Ready Apps — Udemy, 2026",
+            details: "Actively upskilling in native Android (Kotlin/Compose) and iOS (Swift/SwiftUI)."
         }
     ],
 
     certifications: [
         {
-            title: "Advanced Flutter Development",
+            title: "Advanced Flutter: Build Enterprise-Ready Apps",
             issuer: "Udemy",
-            year: "2026"
+            year: "2026",
+            url: "http://ude.my/UC-75d6cc21-9842-4a64-8d49-9eaccdc7b146"
         }
     ],
 
     education: {
-        degree: "Bachelor of Technology in Information Technology",
+        degree: "B.Tech in Information Technology",
         institution: "MES College of Engineering, Kuttippuram (KTU University)",
-        year: "2017 - 2021",
-        gpa: "6.87"
+        year: "2017 – 2021"
     },
 
     socialLinks: [

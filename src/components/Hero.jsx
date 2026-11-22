@@ -1,32 +1,28 @@
 import { portfolioData } from '../data/portfolio';
-import SocialLinks from './common/SocialLinks';
 
 export default function Hero() {
     return (
-        <section id="home" className="section-shell">
-            <div className="space-y-6">
-                <p className="text-sm uppercase tracking-[0.3em] accent">/ home</p>
-                <h1 className="text-4xl leading-tight sm:text-5xl">
-                    <span className="block text-[#f3f4f6]">Hi, I’m {portfolioData.name}</span>
-                    <span className="mt-2 block accent">{portfolioData.title}</span>
+        <section id="home" className="section-shell hero-section">
+            <div className="hero-content">
+                <p className="eyebrow">{portfolioData.title}</p>
+                <h1>
+                    <span className="hero-greeting">I build mobile products that scale.</span>
+                    <span className="hero-name">{portfolioData.name}</span>
                 </h1>
-                <p className="max-w-2xl text-lg leading-8 section-copy">{portfolioData.bio}</p>
+                <p className="hero-stack">{portfolioData.headline}</p>
+                <p className="hero-bio">{portfolioData.bio}</p>
 
-                <ul className="space-y-2 text-sm text-[#9ca3af]">
-                    <li><span className="accent mr-2">&gt;</span> Flutter, Dart, Firebase, and REST APIs</li>
-                    <li><span className="accent mr-2">&gt;</span> Product-minded builder with 4+ years shipping mobile apps</li>
-                    <li><span className="accent mr-2">&gt;</span> Focused on maintainable code and clean UX</li>
+                <ul className="metric-list" aria-label="Career highlights">
+                    <li><strong>4.5+</strong><span>Years experience</span></li>
+                    <li><strong>10+</strong><span>Apps shipped to stores</span></li>
+                    <li><strong>Clean Architecture</strong><span>& native interop</span></li>
                 </ul>
 
-                <div className="flex flex-wrap gap-4 pt-2 text-sm">
-                    <a href="#contact" className="soft-link">[ contact ]</a>
-                    <a href="#projects" className="soft-link">[ projects ]</a>
-                    <a href="https://drive.google.com/drive/u/1/folders/16-sn15irjaJY-KQrUgCeTGqwU0FXKEVG" target="_blank" rel="noreferrer" className="soft-link">[ resume ]</a>
-                </div>
-
-                <div className="pt-4">
-                    <SocialLinks links={portfolioData.socialLinks} compact={true} />
-                </div>
+                <nav aria-label="Primary actions" className="hero-actions">
+                    <a href="#projects" className="button button-primary">View projects <span aria-hidden="true">↗</span></a>
+                    <a href="#experience" className="button button-secondary">Experience</a>
+                    <a href="#contact" className="button button-secondary">Contact</a>
+                </nav>
             </div>
         </section>
     );
